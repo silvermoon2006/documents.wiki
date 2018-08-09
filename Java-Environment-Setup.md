@@ -14,7 +14,7 @@ Environment Setup
   To fix the java path issue:
   1. Go to your installed jdk bin folder and copy the path. It should be something like this:
      ```C:\Program Files\Java\jdk1.7.0_80\bin```
-  2. Open up a Windows Explorer window
+  2. Open up a Windows Explorer window, click on Computer in the side panel
 
 
 ## Replace Java Security Files
