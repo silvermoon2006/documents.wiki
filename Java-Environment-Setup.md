@@ -12,7 +12,14 @@ Environment Setup
   Then in that case you have to set the JAVA_HOME path variable correctly.
    
   To fix the java path issue:
-  1. Go to your installed jdk bin folder and copy the path
+  1. Go to your installed jdk bin folder and copy the path. It should be something like this:
+     C:\Program Files\Java\jdk1.7.0_80\bin
+  2. Open up a Windows Explorer window
+
+
+## Replace Java Security Files
+  1. In your Java installed location navigate to \jre\lib\security
+  2. Replace the US Policy and local policy JAR files
 
 
 
