@@ -1,9 +1,9 @@
 Software and Tools for developments
 
-*** Snagit**
+* ** Snagit**
 
   For taking screenshots of the application.
 
-*** Snipping Tool **
+* ** Snipping Tool **
 
   For taking screenshots of the application.
