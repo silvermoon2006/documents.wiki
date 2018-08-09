@@ -2,7 +2,7 @@ Software and Tools for developments
 
 ## Common Software and Tools
 
-* **Snagit** :: For taking screenshots of the application.
+* **[Snagit](https://www.techsmith.com/store/snagit)** :: For taking screenshots and recording your screen.
 
 * **Snipping Tool** :: For taking screenshots of the application.
 
