@@ -1,7 +1,7 @@
 Environment Setup
 
 ## Step 1 : Install JDK
-  1. [Install from here]()
+  1. [Install from here](https://www.oracle.com/technetwork/java/javase/downloads/index.html)
   2. Execute the installer and follow all the direction of installation by accepting all defaults options.
   3. After the installation complete , open a command prompt and type "java -version"
   4. You should be able to see the java version you have installed as "java version 'your java version'"
