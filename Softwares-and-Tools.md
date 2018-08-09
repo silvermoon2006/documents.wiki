@@ -14,3 +14,7 @@ Software and Tools for developments
 
   For Screen recording
 
+
+* **Filmora**
+
+  For video editing
