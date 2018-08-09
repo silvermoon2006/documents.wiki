@@ -1,4 +1,4 @@
 **Menu**
 * [About]()
-* [Java]()
-* Angular()
+* [Java](https://github.com/silvermoon2006/documents/wiki/Java)
+* [Angular]()
