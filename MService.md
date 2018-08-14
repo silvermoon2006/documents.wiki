@@ -1,7 +1,7 @@
-Softwares:::
+##Softwares:::
 
-1) MYSQL  
-mysql-5.7.22-macos10.13-x86_64.dmg
+1) MYSQL mysql-5.7.22-macos10.13-x86_64.dmg  
+  https://downloads.mysql.com/archives/community/
 
 2)JDK
 
