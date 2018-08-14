@@ -2,7 +2,7 @@
 1)MYSQL mysql-5.7.22-macos10.13-x86_64.dmg  
   https://downloads.mysql.com/archives/community/
 
-2)JDK jdk-7u51  
+2)JDK jdk-7u51-macosx-x64.dmg
   http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase7-521261.html
 
 3)Apache tomcat 7.0.42  
