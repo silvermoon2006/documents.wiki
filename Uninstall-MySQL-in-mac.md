@@ -14,7 +14,7 @@ cd /usr/local/mysql/bin
 ```
 
 ##    2. Remove MYSQLCOM=-YES- from hostconfig file
-Install "Funtur App" to view hidden files and edit this file.
+To view the hidden files use the **"Command + Shift + Period(Dot Key)"** and edit this file.
 ```bash
 edit /etc/hostconfig and remove the line MYSQLCOM=-YES-
 ```
