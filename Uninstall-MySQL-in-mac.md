@@ -3,7 +3,7 @@
     Open a terminal window
     Use mysqldump to backup your databases to text files!
 
-    1. Stop the database server
+##    1. Stop the database server
 
 ```bash
     Apple Menu -> System Prefernces -> Select MySQL
@@ -11,12 +11,13 @@
 ```
  
 
-    2. Remove MYSQLCOM=-YES- from hostconfig file
+##    2. Remove MYSQLCOM=-YES- from hostconfig file
 
 ```bash
     edit /etc/hostconfig and remove the line MYSQLCOM=-YES-
 ```
-    3. Execute the following commands from the terminal
+
+##    3. Execute the following commands from the terminal
 
 ```bash
     sudo rm /usr/local/mysql
