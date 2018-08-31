@@ -30,3 +30,14 @@ FLUSH PRIVILEGES;
 
 4. Stop the safe mode server and start your regular server back. The new password should work now. Worked like a charm for me :)
 To stop the safe mode use "Control + Z"
+
+
+
+
+cd /usr/local/mysql/bin   
+./mysql -u root -p  
+
+SET PASSWORD FOR 'root'@'localhost' = PASSWORD('New-Password-here');  
+
+ALTER USER 'root'@'localhost' PASSWORD EXPIRE NEVER;  
+
