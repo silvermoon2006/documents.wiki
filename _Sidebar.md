@@ -8,4 +8,5 @@
 * [Software & Tools](https://github.com/silvermoon2006/documents/wiki/Softwares-and-Tools)
 * [MAC System Setup](https://github.com/silvermoon2006/documents/wiki/Mac-Laptop-Setup)
   * [Uninstall MySQL](https://github.com/silvermoon2006/documents/wiki/Uninstall-MySQL-in-mac)
+  * [Mac Keyboard shortcut](https://github.com/silvermoon2006/documents/wiki/Mac-Keboard-ShortCut)
 * [MService](https://github.com/silvermoon2006/documents/wiki/MService)
