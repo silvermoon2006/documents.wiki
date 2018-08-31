@@ -2,12 +2,14 @@
 
     Open a terminal window
     Use mysqldump to backup your databases to text files!
+
     1. Stop the database server
 
 ```bash
     Apple Menu -> System Prefernces -> Select MySQL
+    If the MySQL is already running stop it by "Stop MySQL server" 
 ```
-    If the MySQL is already running stop it by "Stop MySQL server"  
+ 
 
     2. Remove MYSQLCOM=-YES- from hostconfig file
 
