@@ -5,11 +5,14 @@
 
 ##    1. Stop the database server
 
+Go to Apple Menu -> System Prefernces -> Select MySQL
+If the MySQL is already running stop it by "Stop MySQL server" 
+OR by using the following command from the terminal.
 ```bash
-    Apple Menu -> System Prefernces -> Select MySQL
-    If the MySQL is already running stop it by "Stop MySQL server" 
+   cd /usr/local/mysql/bin
+./mysqladmin -u root shutdown
+
 ```
- 
 
 ##    2. Remove MYSQLCOM=-YES- from hostconfig file
 
