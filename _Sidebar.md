@@ -7,4 +7,5 @@
   * [Cordova Setup](https://github.com/silvermoon2006/documents/wiki/Java-Environment-Setup)
 * [Software & Tools](https://github.com/silvermoon2006/documents/wiki/Softwares-and-Tools)
 * [MAC System Setup](https://github.com/silvermoon2006/documents/wiki/Mac-Laptop-Setup)
+  * [Uninstall MySQL](https://github.com/silvermoon2006/documents/wiki/Uninstall-MySQL-in-mac)
 * [MService](https://github.com/silvermoon2006/documents/wiki/MService)
