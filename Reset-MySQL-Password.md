@@ -25,8 +25,9 @@ UPDATE mysql.user SET authentication_string=PASSWORD("your-password") WHERE User
 
 Refresh and quit:
 
-FLUSH PRIVILEGES;
+FLUSH PRIVILEGES;  
 
+\q.
 
 4. Stop the safe mode server and start your regular server back. The new password should work now. Worked like a charm for me :)
 To stop the safe mode use "Control + Z"
