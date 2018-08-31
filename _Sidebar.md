@@ -9,4 +9,5 @@
 * [MAC System Setup](https://github.com/silvermoon2006/documents/wiki/Mac-Laptop-Setup)
   * [Uninstall MySQL](https://github.com/silvermoon2006/documents/wiki/Uninstall-MySQL-in-mac)
   * [Mac Keyboard shortcut](https://github.com/silvermoon2006/documents/wiki/Mac-Keboard-ShortCuts)
+  * [Reset MySQL Pass](https://github.com/silvermoon2006/documents/wiki/Reset-MySQL-Password)
 * [MService](https://github.com/silvermoon2006/documents/wiki/MService)
