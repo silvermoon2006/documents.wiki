@@ -2,7 +2,10 @@
 
     Open a terminal window
     Use mysqldump to backup your databases to text files!
-    Stop the database server
+    * Stop the database server
+    Apple Menu -> System Prefernces -> Select MySQL
+    If the MySQL is already running stop it by "Stop MySQL server"
+
     sudo rm /usr/local/mysql
     sudo rm -rf /usr/local/mysql*
     sudo rm -rf /Library/StartupItems/MySQLCOM
