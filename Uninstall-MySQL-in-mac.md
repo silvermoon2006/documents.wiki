@@ -1,6 +1,6 @@
-## To uninstall MySQL and completely remove it (including all databases) from your Mac do the following:
+## Steps to uninstall MySQL and completely remove it from your Mac:
 
-    Open a terminal window
+First open the terminal window, and take all the backup of your database.
     Use mysqldump to backup your databases to text files!
 
 ##    1. Stop the database server
