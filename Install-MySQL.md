@@ -25,7 +25,7 @@ You will see MySQL icon at the bottom of the window, click on that, it will open
 
 ## Step 5: Update the password, its important  
 
-  a) Open the terminal and use below bash commands  
+  a) Open the terminal and use below commands  
   b) cd /usr/local/mysql/bin  
   c) ./mysql -u root -p  
   d) Enter the temporary password which was generated at the time of mysql server installion, please refer the above screenshot.  
