@@ -22,6 +22,18 @@
 
 ## Step 3: Install the SDK
 
+Install the downloaded sdk , and check by the following command again to verify your installation.  
+**cd /Library/Java/JavaVirtualMachines/**
+
+## Step 4: Set the JAVA_HOME path variable.  
+  Use the below commands to set up the path variable, generally the path variable in mac is setup in .bash_profile file in root directory.  
+a) **vi .bash_profile** -To open the .bash_profile file in vi editor.  
+b) **i** - To edit the file (from command mode to insert mode)  
+c) add the following entries, and comments those versions which you don't want to make as default java version for JAVA_HOME  
+  i) export JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk1.7.0_80/Contents/Home"  
+  ii) export JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk1.8.0_121/Contents/Home"  
+d) **Esc** - To escape from insert mode to command mode again.  
+e) :wq - To save your changes and exit from the .bash_profile file.  
 
  
 
