@@ -18,8 +18,9 @@ Generally by default the auto start option will be on so the server will be star
 apple menu-> System Preferences ->
 [[https://github.com/silvermoon2006/documents/blob/master/system_preferences.png]]
 
-You will see MySQL icon at the bottom of the window, click on that, it will open the mysql server status window  
+You will see MySQL icon at the bottom of the window, click on that, it will open the mysql server status window, If the server is not running click on Start server button to start the server.  
 
+[[https://github.com/silvermoon2006/documents/blob/master/mysql_server_status.png]]
 
 
 
