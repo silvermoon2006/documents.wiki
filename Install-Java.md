@@ -13,6 +13,6 @@
   [[https://github.com/silvermoon2006/images/blob/master/mac/java-installation-popup.png]]
 
 
-## Step 2: Go to SDK download page of oracle site.
+## Step 2: Go to java SDK download page of oracle site.
 
  Clik [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) to install java sdk 1.8
