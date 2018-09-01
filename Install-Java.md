@@ -28,7 +28,7 @@ Install the downloaded sdk , and check by the following command again to verify 
 ## Step 4: Set the JAVA_HOME path variable.  
   Use the below commands to set up the path variable, generally the path variable in mac is setup in .bash_profile file in root directory.  
 
-a) **vi .bash_profile** -To open the .bash_profile file in vi editor.  
+*  **vi .bash_profile** -To open the .bash_profile file in vi editor.  
 
 b) **i** - To edit the file (from command mode to insert mode)  
 
