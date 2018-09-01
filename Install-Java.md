@@ -35,8 +35,8 @@ Install the downloaded sdk , and check by the following command again to verify 
 *  add the following entries, and comments those versions which you don't want to make as default java version 
    for JAVA_HOME 
 ```bash 
-      export JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk1.7.0_80.jdk/Contents/Home"  
-      #export JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk1.8.0_181.jdk/Contents/Home"  
+export JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk1.7.0_80.jdk/Contents/Home"  
+#export JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk1.8.0_181.jdk/Contents/Home"  
 ```
 *  **Esc** - To escape from insert mode to command mode again.  
 
