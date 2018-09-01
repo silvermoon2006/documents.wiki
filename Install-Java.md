@@ -41,5 +41,6 @@ d) **Esc** - To escape from insert mode to command mode again.
 
 e) **:wq** - To save your changes and exit from the .bash_profile file.  
 
- 
+## Step 4: Finally check your current active java version.
 
+**java -version**
