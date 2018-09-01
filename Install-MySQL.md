@@ -29,9 +29,9 @@ You will see MySQL icon at the bottom of the window, click on that, it will open
   b) cd /usr/local/mysql/bin  
   c) ./mysql -u root -p  
   d) Enter the temporary password which was generated at the time of mysql server installion, please refer the above screenshot.  
-  e) SET PASSWORD FOR 'root'@'localhost' = PASSWORD('New-Password-here');
-  f) ALTER USER 'root'@'localhost' PASSWORD EXPIRE NEVER;
-  g) 
+  e) SET PASSWORD FOR 'root'@'localhost' = PASSWORD('New-Password-here');  
+  f) ALTER USER 'root'@'localhost' PASSWORD EXPIRE NEVER;  
+  g) \q.
 
 [[https://github.com/silvermoon2006/documents/blob/master/reset_mysql_password.png]]
 
