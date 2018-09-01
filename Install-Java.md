@@ -30,16 +30,16 @@ Install the downloaded sdk , and check by the following command again to verify 
 
 *  **vi .bash_profile** -To open the .bash_profile file in vi editor.  
 
-b) **i** - To edit the file (from command mode to insert mode)  
+*  **i** - To edit the file (from command mode to insert mode)  
 
-c) add the following entries, and comments those versions which you don't want to make as default java version 
+*  add the following entries, and comments those versions which you don't want to make as default java version 
    for JAVA_HOME  
       i) export JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk1.7.0_80/Contents/Home"  
       ii) export JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk1.8.0_121/Contents/Home"  
 
-d) **Esc** - To escape from insert mode to command mode again.  
+*  **Esc** - To escape from insert mode to command mode again.  
 
-e) **:wq** - To save your changes and exit from the .bash_profile file.  
+*  **:wq** - To save your changes and exit from the .bash_profile file.  
 
 ## Step 4: Finally check your current active java version.
 
