@@ -16,7 +16,7 @@ At the time of installation it will automatically generate a temporary password,
 ## Step 4: After the installation , restart your computer.
 Generally by default the auto start option will be on so the server will be started when you will restart your computer, if it is not started then please go to  the  
 apple menu-> System Preferences ->
-
+[[https://github.com/silvermoon2006/documents/blob/master/system_preferences.png]]
 You will see MySQL icon at the bottom of the window, click on that, it will open the mysql server status window  
 
 
