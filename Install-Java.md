@@ -10,7 +10,7 @@
     If there is no java is installed in your system it will show you a message "No Java runtime present,
     requesting install" and it will also open a popup.  
 
-  [[https://github.com/silvermoon2006/images/blob/master/mac/java-installation-popup.png]]
+    [[https://github.com/silvermoon2006/images/blob/master/mac/java-installation-popup.png]]
 
 
 ## Step 2: Go to java SDK download page of oracle site.
