@@ -36,3 +36,4 @@ You will see MySQL icon at the bottom of the window, click on that, it will open
 [[https://github.com/silvermoon2006/documents/blob/master/reset_mysql_password.png]]
 
 
+[You Tube Video Link](https://www.youtube.com/watch?v=4C9mPsLzwRo)
