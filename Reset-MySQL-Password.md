@@ -1,7 +1,7 @@
 Have you forgotten your Mac OS X 'ROOT' password  and need to reset it?  Follow these 4 simple steps:
 
 1.  Stop the mysqld server.  Typically this can be done by from 'System Prefrences' > MySQL > 'Stop MySQL Server'
-
+[[https://github.com/silvermoon2006/documents/blob/master/mysql_server_status.png|alt=MySQL Server Status]]
 2.  Start the server in safe mode with privilege bypass
 
      From a terminal:
