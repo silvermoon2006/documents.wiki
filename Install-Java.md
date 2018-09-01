@@ -42,7 +42,7 @@ export JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk1.7.0_80.jdk/Contents/Hom
 
 *  **ZZ** - To save your changes and exit from the .bash_profile file.  
 
-## Step 5: Finally check your current active java version and JAVA_HOME value
+## Step 5: Finally Restart your system and check your current active java version and JAVA_HOME value
 ```bash
     java -version
     $JAVA_HOME
