@@ -41,6 +41,6 @@ Install the downloaded sdk , and check by the following command again to verify 
 
 *  **:wq** - To save your changes and exit from the .bash_profile file.  
 
-## Step 4: Finally check your current active java version.
+## Step 5: Finally check your current active java version.
 
 **java -version**
