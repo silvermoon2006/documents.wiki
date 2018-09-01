@@ -9,3 +9,5 @@
  c) **java -version** - This command will show you which version is default and currently active in your system.
     If there is no java is installed in your system it will show you a message "No Java runtime present,
     requesting install" and it will also open a popup.  
+
+  [[https://github.com/silvermoon2006/images/blob/master/mac/java-installation-popup.png]]
