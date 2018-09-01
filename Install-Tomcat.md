@@ -24,7 +24,7 @@ sudo chmod +x /Library/Tomcat/apache-tomcat-7.0.*/bin/*.sh
 ```bash
 /Library/Tomcat/bin/startup.sh
 ```
-Step 4 – stop:
+## Step 4 – stop:
 ```bash
 /Library/Tomcat/bin/shutdown.sh
 ```
