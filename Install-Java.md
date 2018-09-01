@@ -40,7 +40,7 @@ export JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk1.7.0_80.jdk/Contents/Hom
 ```
 *  **Esc** - To escape from insert mode to command mode again.  
 
-*  **shift-z-z** - To save your changes and exit from the .bash_profile file.  
+*  **ZZ** - To save your changes and exit from the .bash_profile file.  
 
 ## Step 5: Finally check your current active java version and JAVA_HOME value
 ```bash
