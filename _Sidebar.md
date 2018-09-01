@@ -9,6 +9,7 @@
 * [MAC System Setup](https://github.com/silvermoon2006/documents/wiki/Mac-Laptop-Setup)
   * [vi editor](https://github.com/silvermoon2006/documents/wiki/vi-editor-commands)
   * [Install Java](https://github.com/silvermoon2006/documents/wiki/Install-Java)
+  * [Install Tomcat](https://github.com/silvermoon2006/documents/wiki/Install-Tomcat)
   * [Install Eclipse](https://github.com/silvermoon2006/documents/wiki/Install-Eclipse)
   * [Install MySQL](https://github.com/silvermoon2006/documents/wiki/Install-MySQL)
   * [Uninstall MySQL](https://github.com/silvermoon2006/documents/wiki/Uninstall-MySQL-in-mac)
