@@ -33,7 +33,7 @@ You will see MySQL icon at the bottom of the window, click on that, it will open
   f) ALTER USER 'root'@'localhost' PASSWORD EXPIRE NEVER;  
   g) \q.
 
-[[https://github.com/silvermoon2006/documents/blob/master/reset_mysql_password.png]]
+[[https://github.com/silvermoon2006/documents/blob/master/reset_mysql_password.png]]  
 
-
+How to install mysql in mac osx and reset its temporary password.  
 [You Tube Video Link](https://www.youtube.com/watch?v=4C9mPsLzwRo)
