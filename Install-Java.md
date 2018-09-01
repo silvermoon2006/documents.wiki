@@ -2,8 +2,8 @@
 
 ## Step 1: First check if java is already installed in your system , if so which version it is. 
 
- a) **cd /Library/Java/JavaVirtualMachines/** -This is the java installation directory.
- b) **ls** -This command will show you all the installed versions of java in your system.
- c) java -version - This command will show you which version is default and currently active in your system.
+ a) **cd /Library/Java/JavaVirtualMachines/** -This is the java installation directory.  
+ b) **ls** -This command will show you all the installed versions of java in your system.  
+ c) **java -version** - This command will show you which version is default and currently active in your system.
     If there is no java is installed in your system it will show you a message "No Java runtime present,
-    requesting install" and it will also open a popup.
+    requesting install" and it will also open a popup.  
