@@ -30,4 +30,6 @@ You will see MySQL icon at the bottom of the window, click on that, it will open
   c) ./mysql -u root -p  
   b) Enter the temporary password which was generated at the time of mysql server installion, please refer the above screenshot.  
 
+[[https://github.com/silvermoon2006/documents/blob/master/reset_mysql_password.png]]
+
 
