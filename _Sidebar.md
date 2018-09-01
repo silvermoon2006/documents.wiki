@@ -13,6 +13,6 @@
   * [Install Eclipse](https://github.com/silvermoon2006/documents/wiki/Install-Eclipse)
   * [Install MySQL](https://github.com/silvermoon2006/documents/wiki/Install-MySQL)
   * [Uninstall MySQL](https://github.com/silvermoon2006/documents/wiki/Uninstall-MySQL-in-mac)
-  * [Mac Keyboard shortcut](https://github.com/silvermoon2006/documents/wiki/Mac-Keboard-ShortCuts)
   * [Reset MySQL Pass](https://github.com/silvermoon2006/documents/wiki/Reset-MySQL-Password)
+  * [Mac Keyboard shortcut](https://github.com/silvermoon2006/documents/wiki/Mac-Keboard-ShortCuts)
 * [MService](https://github.com/silvermoon2006/documents/wiki/MService)
