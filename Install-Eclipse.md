@@ -5,3 +5,6 @@
 
 * Select the Mac version Eclipse IDE for Java EE Developers
 
+  [[https://github.com/silvermoon2006/images/blob/master/mac/eclipse_neon_mac_version.png]]
+
+
