@@ -39,7 +39,7 @@ c) add the following entries, and comments those versions which you don't want t
 
 d) **Esc** - To escape from insert mode to command mode again.  
 
-e) :wq - To save your changes and exit from the .bash_profile file.  
+e) **:wq** - To save your changes and exit from the .bash_profile file.  
 
  
 
