@@ -8,6 +8,7 @@
 * [Software & Tools](https://github.com/silvermoon2006/documents/wiki/Softwares-and-Tools)
 * [MAC System Setup](https://github.com/silvermoon2006/documents/wiki/Mac-Laptop-Setup)
   * [vi editor](https://github.com/silvermoon2006/documents/wiki/vi-editor-commands)
+  * [Install Java](https://github.com/silvermoon2006/documents/wiki/Install-Java)
   * [Install MySQL](https://github.com/silvermoon2006/documents/wiki/Install-MySQL)
   * [Uninstall MySQL](https://github.com/silvermoon2006/documents/wiki/Uninstall-MySQL-in-mac)
   * [Mac Keyboard shortcut](https://github.com/silvermoon2006/documents/wiki/Mac-Keboard-ShortCuts)
