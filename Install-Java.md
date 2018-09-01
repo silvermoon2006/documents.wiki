@@ -1,0 +1,1 @@
+## How to install multiple version of java in mac os and set the path variable.
