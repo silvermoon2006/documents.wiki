@@ -11,5 +11,6 @@ Select the respective version and operating system, then download the DMG file.
 
 ## Step 3: Install the DMG, and rember temporary password 
 At the time of installation it will automatically generate a temporary password, please remember that temporary password or else you will not be able to connect to server in future.
+[[https://github.com/silvermoon2006/documents/blob/master/mysql_temp_password.png]]
 
 
