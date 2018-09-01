@@ -44,7 +44,7 @@ export JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk1.7.0_80.jdk/Contents/Hom
 
 ## Step 5: Finally Restart your system and check your current active java version and JAVA_HOME value
 ```bash
-    java -version
-    $JAVA_HOME
-    $JAVA_HOME/bin/java -version  
+java -version
+$JAVA_HOME
+$JAVA_HOME/bin/java -version  
 ```
