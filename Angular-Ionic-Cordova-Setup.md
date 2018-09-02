@@ -95,11 +95,11 @@ STEP : Make your app ready for publishing to google app store
 5) after updating use "ionic cordova resources" command to generate the icons for all devices in android and ios folder.
 6) "ionic cordova run android --device": to run the app in connected device.
 7) update the following in congig.xml file to give correct name and configuration details.
-   widget id="com.mollaservices.app", Please keep in mind this will be your app in google play store
+   widget id="com.mservices.app", Please keep in mind this will be your app in google play store
    version="1.0.0" , this is the release version control, every time you have to update this version.
-   <name>Molla Services</name>
+   <name>M Services</name>
    <description>A Molla Services App.</description>
-   <author email="mollaservices@gmail.com" href="https://www.mollaservices.com/">Molla Services</author>
+   <author email="mservices@gmail.com" href="https://www.moservices.com/">M Services</author>
    
    To know details about the config.xml reffer the below link for more details:
    https://cordova.apache.org/docs/en/latest/config_ref/
@@ -120,13 +120,13 @@ https://developer.android.com/studio/publish/index.html
    Open Android Studio by selecting the "Open an existing Android Studio Project"
    Select the android folder from the platform folder of your project location, which is generated 
    by the following command "ionic cordova platform add android" in previous step 
-   Example:  D:\AngularJs-Workspace\Angular2IonicPOC\MollaServicesMobile\platforms
+   Example:  D:\AngularJs-Workspace\Angular2IonicPOC\MServicesMobile\platforms
 3) In Android Studio go to Build->Generate Signed APK->Create New
 4) Enter all the fields and click ok
-   Key Store Path: C:\Users\Monirul Molla\Keystore\mollaservices-android.jks (You can create any folder under user directory to save your jks file)
+   Key Store Path: C:\Users\<User Name>\Keystore\mservices-android.jks (You can create any folder under user directory to save your jks file)
    Password: Moni743424
    Confirm Password: Moni743424
-   Alias: MollaServicesKey
+   Alias: MServicesKey
    Validy: 25 Years
    First and Last Name: Monirul Molla
    Organizationl unit: Molla Services
@@ -137,13 +137,13 @@ https://developer.android.com/studio/publish/index.html
 
 5)Click Next 
   a) APK Destination folder by default will be selected as below no need to change any thing.
-     D:\AngularJs-Workspace\Angular2IonicPOC\MollaServicesMobile\platforms\android\app
+     D:\AngularJs-Workspace\Angular2IonicPOC\MServicesMobile\platforms\android\app
   b) select bulid type as release 
   c) select both the signature versions:(dont forget to select both the check box below)
      i) V1 (Jar Signature) ii) V2 (Full APK Signature)
 6) And Click Finish
 7) It will automatically build and generate a jks file  in the following location "app-release.apk"
-  D:\AngularJs-Workspace\Angular2IonicPOC\MollaServicesMobile\platforms\android\app\release
+  D:\AngularJs-Workspace\Angular2IonicPOC\MServicesMobile\platforms\android\app\release
 
 
 =================================================================================================================
