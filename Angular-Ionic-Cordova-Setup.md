@@ -166,10 +166,10 @@ https://developer.android.com/studio/publish/index.html
 
 ## Some reference links
 
-https://ionicframework.com/docs/
-https://ionicframework.com/docs/v1/guide/publishing.html
-https://cordova.apache.org/docs/en/latest/config_ref/
-https://developer.android.com/studio/publish/index.html
+https://ionicframework.com/docs/  
+https://ionicframework.com/docs/v1/guide/publishing.html  
+https://cordova.apache.org/docs/en/latest/config_ref/  
+https://developer.android.com/studio/publish/index.html  
 
 
 
