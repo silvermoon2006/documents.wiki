@@ -89,72 +89,72 @@ https://cordova.apache.org/docs/en/latest/guide/platforms/android/
    icon.png file size should be 1024 width X 1024 height: This will be your application icon
    splash.png file size should be 2208 width by 2208height: This will be the bacground which will display at the time lodaing the app behing the busy icon 
 5) after updating use "ionic cordova resources" command to generate the icons for all devices in android and ios folder.
-6) "ionic cordova run android --device": to run the app in connected device.
-7) update the following in congig.xml file to give correct name and configuration details.
-   widget id="com.mservices.app", Please keep in mind this will be your app in google play store
-   version="1.0.0" , this is the release version control, every time you have to update this version.
-   <name>M Services</name>
-   <description>A M Services App.</description>
-   <author email="mservices@gmail.com" href="https://www.moservices.com/">M Services</author>
+6) "ionic cordova run android --device": to run the app in connected device.  
+7) update the following in congig.xml file to give correct name and configuration details.  
+   widget id="com.mservices.app", Please keep in mind this will be your app in google play store  
+   version="1.0.0" , this is the release version control, every time you have to update this version.  
+   <name>M Services</name>  
+   <description>A M Services App.</description>  
+   <author email="mservices@gmail.com" href="https://www.mservices.com/">M Services</author>  
    
-   To know details about the config.xml reffer the below link for more details:
-   https://cordova.apache.org/docs/en/latest/config_ref/
+   To know details about the config.xml reffer the below link for more details:   
+   https://cordova.apache.org/docs/en/latest/config_ref/  
    
-8) Before going to publish the app to google store you have to create a build release by the following command.
-   "ionic cordova build --release android"
-   (you can also execute "ionic cordova build --release ios" to publish the app to iphone)
-9) "ionic cordova emulate android"
+8) Before going to publish the app to google store you have to create a build release by the following command.  
+   "ionic cordova build --release android"  
+   (you can also execute "ionic cordova build --release ios" to publish the app to iphone)  
+9) "ionic cordova emulate android"  
 
 
 
 ## STEP : To Generate APK from Android Studio
 
-1) You may get details in the below link:
-https://developer.android.com/studio/publish/index.html
+1) You may get details in the below link:  
+https://developer.android.com/studio/publish/index.html  
 
-2) Sign your App first you need to generate the APK and you can do that from Android Studio:
-   Open Android Studio by selecting the "Open an existing Android Studio Project"
-   Select the android folder from the platform folder of your project location, which is generated 
-   by the following command "ionic cordova platform add android" in previous step 
-   Example:  D:\AngularJs-Workspace\Angular2IonicPOC\MServicesMobile\platforms
-3) In Android Studio go to Build->Generate Signed APK->Create New
-4) Enter all the fields and click ok
-   Key Store Path: C:\Users\<User Name>\Keystore\mservices-android.jks (You can create any folder under user directory to save your jks file)
-   Password: Apple1000001
-   Confirm Password: Apple1000001
-   Alias: MServicesKey
-   Validy: 25 Years
-   First and Last Name: M Molla
-   Organizationl unit: M Services
-   Organization: M Services
-   City or Locality: Kolkata
-   State or Provine: West Bengal
-   Country: IN
+2) Sign your App first you need to generate the APK and you can do that from Android Studio:  
+   Open Android Studio by selecting the "Open an existing Android Studio Project"  
+   Select the android folder from the platform folder of your project location, which is generated   
+   by the following command "ionic cordova platform add android" in previous step   
+   Example:  D:\AngularJs-Workspace\Angular2IonicPOC\MServicesMobile\platforms  
+3) In Android Studio go to Build->Generate Signed APK->Create New  
+4) Enter all the fields and click ok  
+   Key Store Path: C:\Users\<User Name>\Keystore\mservices-android.jks (You can create any folder under user   directory to save your jks file)  
+   Password: Apple1000001  
+   Confirm Password: Apple1000001  
+   Alias: MServicesKey  
+   Validy: 25 Years  
+   First and Last Name: M Molla  
+   Organizationl unit: M Services  
+   Organization: M Services  
+   City or Locality: Charlotte   
+   State or Provine: NC   
+   Country: US  
 
-5)Click Next 
-  a) APK Destination folder by default will be selected as below no need to change any thing.
-     D:\AngularJs-Workspace\Angular2IonicPOC\MServicesMobile\platforms\android\app
-  b) select bulid type as release 
-  c) select both the signature versions:(dont forget to select both the check box below)
-     i) V1 (Jar Signature) ii) V2 (Full APK Signature)
-6) And Click Finish
-7) It will automatically build and generate a jks file  in the following location "app-release.apk"
-  D:\AngularJs-Workspace\Angular2IonicPOC\MServicesMobile\platforms\android\app\release
+5)Click Next   
+  a) APK Destination folder by default will be selected as below no need to change any thing.  
+     D:\AngularJs-Workspace\Angular2IonicPOC\MServicesMobile\platforms\android\app  
+  b) select bulid type as release   
+  c) select both the signature versions:(dont forget to select both the check box below)  
+     i) V1 (Jar Signature) ii) V2 (Full APK Signature)  
+6) And Click Finish  
+7) It will automatically build and generate a jks file  in the following location "app-release.apk"  
+  D:\AngularJs-Workspace\Angular2IonicPOC\MServicesMobile\platforms\android\app\release  
 
 
 
-## STEP: To Publish the App in Google Play store:
+## STEP: To Publish the App in Google Play store:  
 
-1) Search in google "google play store console"
-   Go to the following sign up and pay $25
-   https://play.google.com/apps/publish/
+1) Search in google "google play store console"  
+   Go to the following sign up and pay $25  
+   https://play.google.com/apps/publish/  
 
-2) Create Application
-3) Fill all the required details in store listing , and save as draft.
-4) App Releases -Upload your apk file "app-release.apk" and enter the required details and save.
-5) Update Pricing and distribution details and save
-6) Update content rating.
-7) Now again go to App Release and Edit and rollout the app for publising in the store finally.
+2) Create Application  
+3) Fill all the required details in store listing , and save as draft.  
+4) App Releases -Upload your apk file "app-release.apk" and enter the required details and save.  
+5) Update Pricing and distribution details and save  
+6) Update content rating.  
+7) Now again go to App Release and Edit and rollout the app for publising in the store finally.  
 
 
 
