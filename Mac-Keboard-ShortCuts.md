@@ -17,3 +17,33 @@ cd /Volumes/MyDrive
 ```
 
 [[https://github.com/silvermoon2006/images/blob/master/mac/jre_definition.png]]
+
+* when you are getting the following error like node-sass
+
+```console
+> ionic-app-scripts serve --address 0.0.0.0 --port 8100 --livereload-port 35729 --dev-logger-port 53703 --nobrowser
+[app-scripts] /Volumes/MyDrive/Angular/iManager/node_modules/node-sass/lib/binding.js:15
+[app-scripts]       throw new Error(errors.missingBinary());
+[app-scripts]       ^
+[app-scripts] Error: Missing binding /Volumes/MyDrive/Angular/iManager/node_modules/node-sass/vendor/darwin-x64-57/binding.node
+[app-scripts] Node Sass could not find a binding for your current environment: OS X 64-bit with Node.js 8.x
+[app-scripts] Found bindings for the following environments:
+[app-scripts]   - Windows 64-bit with Node.js 8.x
+[app-scripts] This usually happens because your environment has changed since running `npm install`.
+[app-scripts] Run `npm rebuild node-sass --force` to build the binding for your current environment.
+[app-scripts]     at module.exports (/Volumes/MyDrive/Angular/iManager/node_modules/node-sass/lib/binding.js:15:13)
+[app-scripts]     at Object.<anonymous> (/Volumes/MyDrive/Angular/iManager/node_modules/node-sass/lib/index.js:14:35)
+[app-scripts]     at Module._compile (module.js:652:30)
+[app-scripts]     at Object.Module._extensions..js (module.js:663:10)
+[app-scripts]     at Module.load (module.js:565:32)
+[app-scripts]     at tryModuleLoad (module.js:505:12)
+[app-scripts]     at Function.Module._load (module.js:497:3)
+[app-scripts]     at Module.require (module.js:596:17)
+[app-scripts]     at require (internal/module.js:11:18)
+[app-scripts]     at Object.<anonymous> (/Volumes/MyDrive/Angular/iManager/node_modules/@ionic/app-scripts/dist/core/bundle-components.js:6:16)
+```
+
+Use the below command to resolve the issue:
+```bash
+npm rebuild node-sass
+```
