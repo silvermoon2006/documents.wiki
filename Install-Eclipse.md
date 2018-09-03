@@ -1,6 +1,6 @@
 The Installation of eclipse is very simple, please flow the below step  
 
-## Steps: Download eclipse from eclipse.org 
+## To download and install eclipse from eclipse.org 
 
 * I am going to download the eclipse neon version 2 for mac so for the same click [here](http://www.eclipse.org/downloads/packages/release/neon/2)  
 
@@ -11,6 +11,13 @@ The Installation of eclipse is very simple, please flow the below step
 * After the download finish, go to the Download folder of your Mac and copy the Eclipse.app to Applications folder  
 
 * Then open the Eclipse to use.
+
+## To uninstall eclipse from your MAC
+
+  1) Go to your application folder  
+  2) Right Click on Eclipse.app  
+  3) Select "Move to Trash"  
+  4) That's all your eclipse is uninstalled.  
  
 
 
