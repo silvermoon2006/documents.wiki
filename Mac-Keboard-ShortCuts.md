@@ -47,3 +47,6 @@ Use the below command to resolve the issue:
 ```bash
 npm rebuild node-sass
 ```
+
+
+sudo find / -name webapps
