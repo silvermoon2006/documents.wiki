@@ -49,4 +49,26 @@ npm rebuild node-sass
 ```
 
 
+
+
+## I've been reading on many sites how to use iptables to reroute one port to another in Linux. For instance, rerouting port 80 to 8080 would look like this...
+
+iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to 8080
+
+My concern is, what if I change my mind? I haven't read anywhere that gives syntax for correcting it. I assume there is a (simple?) way to do it, but I'm too new at Linux to intuitively figure out how to restore port 80 to its original behavior without reinstalling the OS.
+
+So the solution is below:
+To add:
+```bash
+iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to 8080
+```
+Notice the -A? it means add.
+
+To remove:
+```bash
+iptables -t nat -D PREROUTING -p tcp --dport 80 -j REDIRECT --to 8080. 
+```
+Notice the -D? it means delete.  
+
+
 sudo find / -name webapps
