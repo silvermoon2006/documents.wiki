@@ -53,6 +53,23 @@ npm rebuild node-sass
 
 /home/monirul/public_html
 
+## How to inspect XML files in a terminal
+
+You can use xmllint to pretty-print ugly XML files on your terminal. Just say:
+
+Copy
+xmllint --format file.xml
+
+That will restructure containers nicely into individual sections with proper indentation.\
+Note that it will automagically work on gzipped XML files!
+
+To write pretty output to a new file, just use the -o switch (short for --output):
+
+Copy
+xmllint --format file.xml -o pretty_file.xml
+
+
+
 ## I've been reading on many sites how to use iptables to reroute one port to another in Linux. For instance, rerouting port 80 to 8080 would look like this...
 
 iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to 8080
