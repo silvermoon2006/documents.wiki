@@ -49,7 +49,9 @@ npm rebuild node-sass
 ```
 
 
+## put index.html at the below location
 
+/home/monirul/public_html
 
 ## I've been reading on many sites how to use iptables to reroute one port to another in Linux. For instance, rerouting port 80 to 8080 would look like this...
 
