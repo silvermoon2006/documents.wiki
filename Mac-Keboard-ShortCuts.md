@@ -47,7 +47,8 @@ Use the below command to resolve the issue:
 ```bash
 npm rebuild node-sass
 ```
-
+// Active internet Connections:
+netstat -tlpn
 
 ## put index.html at the below location
 
