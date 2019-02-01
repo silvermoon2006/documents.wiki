@@ -92,3 +92,12 @@ Notice the -D? it means delete.
 
 
 sudo find / -name webapps
+
+
+
+
+
+
+## To restart apachee server:
+
+sudo systemctl restart httpd.service
