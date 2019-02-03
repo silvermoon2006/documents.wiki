@@ -101,3 +101,8 @@ sudo find / -name webapps
 ## To restart apachee server:
 
 sudo systemctl restart httpd.service
+
+
+## Find the location of files with extention key
+
+find / -type f -name *.key
