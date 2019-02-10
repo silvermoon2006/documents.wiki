@@ -1,1 +1,1 @@
-Angular wiki page
+What is the Best way to Declare and Access a Global Variable in Angular 2? 
