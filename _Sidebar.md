@@ -3,7 +3,7 @@
 * [Java](https://github.com/silvermoon2006/documents/wiki/Java)
   * [Environment Setup](https://github.com/silvermoon2006/documents/wiki/Java-Environment-Setup)
 * [Angular](https://github.com/silvermoon2006/documents/wiki/Angular)
-  * [Angular Env Setup](https://github.com/silvermoon2006/documents/wiki/Java-Environment-Setup)
+  * [Angular Features](https://github.com/silvermoon2006/documents/wiki/Angular)
   * [Ionic Cordova Setup](https://github.com/silvermoon2006/documents/wiki/Angular-Ionic-Cordova-Setup)
 * [Software & Tools](https://github.com/silvermoon2006/documents/wiki/Softwares-and-Tools)
 * [MAC System Setup](https://github.com/silvermoon2006/documents/wiki/Mac-Laptop-Setup)
