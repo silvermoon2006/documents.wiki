@@ -42,7 +42,7 @@ export class MenuComponent implements OnInit {
      
 	 $( document ).ready(function() {
 	 
-	   //put your java script here
+	   //put your jQuery script here
 	 
      });
   
