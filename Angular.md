@@ -18,3 +18,24 @@ export class ConstantsService{
 
 ```
 
+2) Add the ConstantService to the providers of app.module.ts  
+The below command will create a service file inside the directory "common/services"  
+
+```javascript
+import { BrowserModule } from '@angular/platform-browser';
+import { NgModule } from '@angular/core';
+import { AppRoutingModule } from './app-routing.module';
+import { AppComponent } from './app.component';
+import { ConstantsService } from './common/services/constants.service';
+@NgModule({
+  declarations: [
+    AppComponent,
+  ],
+  imports: [
+    BrowserModule,
+    AppRoutingModule,
+  ],
+  providers: [ConstantsService],
+  bootstrap: [AppComponent]
+})
+```
