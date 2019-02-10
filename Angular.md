@@ -1,6 +1,8 @@
 **Angular Steps**
 * [What is the best way to declare and access a Global Variable in Angular 7?](https://github.com/silvermoon2006/documents/wiki/What-is-the-best-way-to-declare-and-access-a-Global-Variable-in-Angular-7)
 
+* [How to add ngb bootrstrap datepicker in angular](https://github.com/silvermoon2006/documents/wiki/How-to-add-ngb-bootrstrap-datepicker-in-angular)
+
 
 ## How to add ngb-bootrstrap datepicker in angular  
 ### 1) create component for datepicker
