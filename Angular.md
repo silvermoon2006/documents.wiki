@@ -1,6 +1,6 @@
 ## What is the best way to declare and access a Global Variable in Angular 7?  
 
-1) Create Global Variables service file :- “constants.service.ts”  
+**1) Create Global Variables service file :- “constants.service.ts” ** 
   The below command will create a service file inside the directory "common/services"
 ```cmd
     ng g service common/services/Constants
@@ -18,7 +18,7 @@ export class ConstantsService{
 
 ```
 
-2) Add the ConstantService to the providers of app.module.ts  
+**2) Add the ConstantService to the providers of app.module.ts ** 
 The below command will create a service file inside the directory "common/services"  
 
 ```javascript
@@ -41,7 +41,7 @@ import { ConstantsService } from './common/services/constants.service';
 ```
 
 
-3) Access the Constant to use in header component
+**3) Access the Constant to use in header component**
 
 ```javascript
 
