@@ -39,3 +39,29 @@ import { ConstantsService } from './common/services/constants.service';
   bootstrap: [AppComponent]
 })
 ```
+
+
+3) Access the Constant to use in header component
+
+```javascript
+
+import { Component, OnInit } from '@angular/core';
+import { ConstantsService } from '../services/constants.service';
+
+@Component({
+  selector: 'app-header',
+  templateUrl: './header.component.html',
+  styleUrls: ['./header.component.scss']
+})
+export class HeaderComponent implements OnInit {
+  distFolderLocation:string;	
+  constructor(private _constant: ConstantsService) { 
+    this.distFolderLocation =this._constant.distFolderLocation;	
+  }
+
+  ngOnInit() {
+
+  }
+
+}
+```
